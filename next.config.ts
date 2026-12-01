@@ -10,8 +10,9 @@ const nextConfig: NextConfig = {
       { source: "/terms", destination: "/#terms", permanent: true },
       { source: "/content-policy", destination: "/#content-policy", permanent: true },
       { source: "/community-guidelines", destination: "/#content-policy", permanent: true },
-      { source: "/eula", destination: "/#eula", permanent: true },
-      { source: "/delete-account", destination: "/#delete-account", permanent: true }
+      { source: "/child-safety", destination: "/#child-safety", permanent: true },
+      { source: "/child-safety-standards", destination: "/#child-safety", permanent: true },
+      { source: "/eula", destination: "/#eula", permanent: true }
     ];
   }
 };

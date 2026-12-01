@@ -32,7 +32,7 @@ export function ContentPolicy() {
         <ul>
           <li><strong>Hate or harassment.</strong> Attacks on people because of their race, religion, nationality, gender, sexuality, or other identity; bullying, mocking, shaming, or targeting another member.</li>
           <li><strong>Threats or encouragement of harm.</strong> Threats of violence; encouragement, approval, or ridicule of suicide, self-harm, abuse, or violence; and specific methods or instructions for harming yourself or others.</li>
-          <li><strong>Explicit sexual content or exploitation.</strong> Sexually explicit descriptions and any sexual content involving minors. You may ask for support about abuse or personal struggles without explicit detail.</li>
+          <li><strong>Explicit sexual content or exploitation.</strong> Sexually explicit descriptions and any sexual content involving minors. You may ask for support about abuse or personal struggles without explicit detail. Our <a href="#child-safety">child safety standards</a> explain how we handle child sexual abuse and exploitation.</li>
           <li><strong>Spam, promotion, or scams.</strong> Advertising, fundraising solicitations, recruitment, repeated promotional messages, or unrelated content. Encouragement is not a place to recruit someone to a church, group, product, or service.</li>
           <li><strong>Privacy violations or impersonation.</strong> Doxxing, identifying private individuals, sharing someone else’s confidential information, or pretending to be someone else.</li>
         </ul>
@@ -45,7 +45,8 @@ export function ContentPolicy() {
         <p>We may review or remove content and restrict or suspend access to enforce this policy and our <a href="#terms">terms of use</a>. Automated checks can make mistakes. If you believe a post was blocked incorrectly, contact support for review.</p>
 
         <h4>Report a concern or ask for review</h4>
-        <p>Email <a href={supportLink("Saint Central content concern or review request") ?? "#support"}>{site.supportEmail ?? "Support"}</a> with where and when the content appeared, the relevant prayer or group, and a brief explanation of your concern. For your own blocked post, include the message you saw and only the text needed to explain the issue. Avoid sending unnecessary personal information about yourself or anyone else.</p>
+        <p>To report a prayer or encouragement note, use Report on it in the app and choose a reason. Reports are anonymous: the person you report isn’t told who reported them. The item is hidden for you right away, and our team reviews the report.</p>
+        <p>You can also email <a href={supportLink("Saint Central content concern or review request") ?? "#support"}>{site.supportEmail ?? "Support"}</a> with where and when the content appeared, the relevant prayer or group, and a brief explanation of your concern. For your own blocked post, include the message you saw and only the text needed to explain the issue. Avoid sending unnecessary personal information about yourself or anyone else.</p>
         <p>Saint Central is not an emergency service. If you or someone else is in immediate danger, contact local emergency services. Prayer and community encouragement can accompany care from a qualified professional.</p>
         <p>Read our <a href="#privacy">privacy policy</a> for information about how submitted content is handled. We will publish changes to these guidelines here with an updated date.</p>
       </div>

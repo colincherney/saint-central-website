@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: "Saint Central — A little prayer goes a long way.",
   description: site.description,
   applicationName: site.name,
+  publisher: site.company,
   ...(site.url ? { alternates: { canonical: site.url } } : {}),
   icons: { icon: "/app-icon.png", apple: "/app-icon.png" },
   openGraph: {
