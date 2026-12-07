@@ -1,4 +1,5 @@
 import { site, storeHelp, supportLink } from "@/lib/site";
+import { Glyph } from "@/components/glyph";
 import { ChildSafety } from "@/components/child-safety";
 import { ContentPolicy } from "@/components/content-policy";
 
@@ -8,10 +9,11 @@ function PrivacyContact() {
 
 export function Legal() {
   return (
-    <section id="legal" className="legal-section section-shell" aria-labelledby="legal-heading">
-      <div className="section-heading legal-heading">
-        <div><p className="eyebrow">THE IMPORTANT DETAILS</p><h2 id="legal-heading">A little clarity.<br />Peace of mind.</h2></div>
-        <p>How we care for your information,<br className="desktop-break" /> and the terms for sharing this space.</p>
+    <section id="legal" className="leaf marked legal-section" aria-labelledby="legal-heading">
+      <div className="text">
+      <div className="section-head">
+        <h2 id="legal-heading">A little clarity.<br />Peace of mind.</h2>
+        <p className="lede">How we care for your information, and the terms for sharing this space.</p>
       </div>
       <div className="legal-list">
         <details id="privacy" className="legal-item">
@@ -111,10 +113,12 @@ export function Legal() {
           <div className="legal-body">
             <p>On iPhone and iPad, {site.company} licenses the Saint Central app to you under Apple’s Standard Licensed Application End User License Agreement, together with our <a href="#terms">terms of use</a>. Read the full agreement on Apple’s website.</p>
             <p>On Android, the license in our <a href="#terms">terms of use</a> applies.</p>
-            <a className="text-link" href={site.appleEula} target="_blank" rel="noopener noreferrer">Read Apple’s standard EULA <span aria-hidden="true">↗</span></a>
+            <a className="text-link" href={site.appleEula} target="_blank" rel="noopener noreferrer">Read Apple’s standard EULA<Glyph name="arrow-up-right" /></a>
           </div>
         </details>
       </div>
+      </div>
+      <aside className="gloss legal-gloss"><p className="gloss-label">Last updated</p><p>{site.updated}</p><p>Questions about your information? Write to <PrivacyContact />.</p></aside>
     </section>
   );
 }

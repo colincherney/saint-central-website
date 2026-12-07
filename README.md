@@ -1,6 +1,6 @@
 # Saint Central
 
-A single-page Next.js website for the Saint Central mobile app. Its nighttime theme uses the app’s lamplit navy, warm cream, and peach palette, with celestial details, rounded surfaces, Inter body text, and serif marketing headings. The illustrated Pray preview and Prayer Pals use artwork adapted from the original app.
+A single-page Next.js website for the Saint Central mobile app. It keeps the app’s nighttime theme of navy, warm cream, peach, and gold, and lays the page out like a Book of Hours on night vellum. Each section has a text block and a margin column for notes, divided by a gold rule. The headline opens with a gilded initial with a candle burning at its apex. The Pray screen sits in an arched frame, and the Prayer Pals appear as bestiary plates. Type is the Alegreya family (display, small caps, and sans), self-hosted through `next/font`. The illustrated Pray preview and Prayer Pals use artwork adapted from the original app. Design direction and tokens are recorded in `DESIGN.md` and `.impeccable/`.
 
 ## Run locally
 

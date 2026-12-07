@@ -1,9 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import localFont from "next/font/local";
+import { Alegreya, Alegreya_SC, Alegreya_Sans } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const inter = localFont({ src: "./fonts/Inter.ttf", variable: "--font-inter", display: "swap", weight: "100 900" });
+/** One superfamily: Alegreya sets display and reading text, Alegreya SC the rubrics, Alegreya Sans the interface. */
+const display = Alegreya({ subsets: ["latin"], variable: "--font-display", display: "swap" });
+const smallCaps = Alegreya_SC({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-sc", display: "swap" });
+const sans = Alegreya_Sans({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-sans", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: site.url ? new URL(site.url) : undefined,
@@ -28,7 +31,7 @@ export const viewport: Viewport = { themeColor: "#14182a", colorScheme: "dark" }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={`${display.variable} ${smallCaps.variable} ${sans.variable}`}>
       <body>{children}</body>
     </html>
   );

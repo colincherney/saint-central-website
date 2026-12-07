@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { Glyph } from "@/components/glyph";
 import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 import { site, supportLink } from "@/lib/site";
 
 const title = "Delete your account — Saint Central";
@@ -21,24 +22,22 @@ const requestLink = supportLink(
 export default function DeleteAccount() {
   return (
     <>
-      <div className="night-sky" aria-hidden="true" />
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className="header section-shell">
-        <a className="brand" href="/" aria-label="Saint Central home"><Image src="/app-icon.png" alt="" width={38} height={38} priority /><span>Saint Central</span></a>
-        <nav aria-label="Main navigation"><a href="/#support">Support</a><a href="/#privacy">Privacy</a></nav>
-      </header>
-      <main id="main" className="deletion-page section-shell">
-        <div className="deletion-intro">
-          <p className="eyebrow">YOUR ACCOUNT, YOUR CHOICE</p>
-          <h1>Delete your Saint Central account</h1>
-          <p>You can delete your Saint Central account and the data that goes with it at any time, in the app or by email. Deletion is permanent and can’t be undone.</p>
-          <p className="updated">Last updated {site.deletionUpdated}</p>
+      <div className="sky" aria-hidden="true" />
+      <SiteHeader home="/" />
+      <main id="main" className="deletion-page">
+        <div className="leaf deletion-intro">
+          <div className="text">
+            <h1>Delete your Saint Central account</h1>
+            <p className="lede">You can delete your Saint Central account and the data that goes with it at any time, in the app or by email. Deletion is permanent and can’t be undone.</p>
+          </div>
+          <aside className="gloss"><p className="gloss-label">Last updated</p><p>{site.deletionUpdated}</p></aside>
         </div>
 
-        <div className="deletion-options">
+        <div className="leaf">
+        <div className="text deletion-options">
           <section className="deletion-card" aria-labelledby="in-app-heading">
-            <span className="deletion-card-label">FASTEST</span>
-            <h2 id="in-app-heading">Delete in the app</h2>
+            <div className="deletion-card-head"><h2 id="in-app-heading">Delete in the app</h2><span className="deletion-card-label">Fastest</span></div>
             <ol className="deletion-steps">
               <li><span>Open Saint Central on your phone and sign in.</span></li>
               <li><span>Tap <strong>Me</strong>, then the <strong>Settings</strong> gear.</span></li>
@@ -49,18 +48,18 @@ export default function DeleteAccount() {
           </section>
 
           <section className="deletion-card" aria-labelledby="email-heading">
-            <span className="deletion-card-label">NO APP NEEDED</span>
-            <h2 id="email-heading">Request by email</h2>
+            <div className="deletion-card-head"><h2 id="email-heading">Request by email</h2><span className="deletion-card-label">No app needed</span></div>
             <ol className="deletion-steps">
               <li><span>Email <a href={requestLink ?? "/#support"}>{site.supportEmail ?? "support"}</a> from the address on your Saint Central account, with the subject <strong>Delete my Saint Central account</strong>.</span></li>
               <li><span>We reply to confirm the request came from you.</span></li>
               <li><span>We delete your account and data within 30 days of confirming, then email you when it’s done.</span></li>
             </ol>
-            <a className="button button-primary" href={requestLink ?? "/#support"}>Email a deletion request<span aria-hidden="true">↗</span></a>
+            <a className="button button-primary" href={requestLink ?? "/#support"}>Email a deletion request<Glyph name="arrow-up-right" /></a>
           </section>
         </div>
+        </div>
 
-        <div className="deletion-details">
+        <div className="leaf deletion-details">
           <section className="deletion-topic" aria-labelledby="deleted-heading">
             <h2 id="deleted-heading">What we delete</h2>
             <div className="legal-body">
@@ -103,8 +102,8 @@ export default function DeleteAccount() {
             <div className="legal-body">
               <p>Deleting your account doesn’t cancel a Saint Central+ subscription. Cancel it with the store you bought it from, before or after you delete your account.</p>
               <ul className="provider-links">
-                <li><a href="https://support.google.com/googleplay/answer/7018481" target="_blank" rel="noopener noreferrer">Cancel on Google Play ↗</a></li>
-                <li><a href="https://support.apple.com/en-us/118428" target="_blank" rel="noopener noreferrer">Cancel on the App Store ↗</a></li>
+                <li><a href="https://support.google.com/googleplay/answer/7018481" target="_blank" rel="noopener noreferrer">Cancel on Google Play<Glyph name="arrow-up-right" /></a></li>
+                <li><a href="https://support.apple.com/en-us/118428" target="_blank" rel="noopener noreferrer">Cancel on the App Store<Glyph name="arrow-up-right" /></a></li>
               </ul>
             </div>
           </section>
